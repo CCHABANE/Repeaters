@@ -1,5 +1,6 @@
 # Repeaters
 **This reference helped me too much to build the repeater control Android app**
+
 **How Your Computer Negotiates with the Repeater’s Admin Panel**
 The biggest secret about opening tplinkrepeater.net or 192.168.0.254 is that it is not a real website on the Internet. Inside your TP-Link TL-WA850RE sits a tiny web server—just like a mini version of the servers that run Google, only stripped down to fit inside a few megabytes of memory. You do not need an Internet connection at all to talk to it; you only need a local network path from your computer to the repeater.
 Understanding the conversation between your browser and that tiny server—both directly and through your main router—gives you about 70% of real-world network administration know-how.
